@@ -1,0 +1,9 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F9F6F0"/>
+  <!-- Símbolo V estilizado -->
+  <path d="M150 120 L200 165 L250 120" stroke="#B8860B" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M140 130 L200 185 L260 130" stroke="#B8860B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <line x1="200" y1="110" x2="200" y2="130" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+  <!-- Texto -->
+  <text x="200" y="235" font-family="Arial, sans-serif" font-size="48" font-weight="400" fill="#B8860B" text-anchor="middle">progen tech</text>
+</svg>

@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #B8860B;
+  --color-gold-light: #D4AF37;
+  --color-gold-dark: #9A7209;
+  --color-gold-glow: rgba(184, 134, 11, 0.3);
+  --color-cream: #F9F6F0;
+  --color-cream-dark: #EBE5D9;
+  --color-sand: #E8E2D5;
+  --color-charcoal: #1A1A1A;
+  --color-charcoal-light: #2D2D2D;
+  --color-warm-gray: #6B6B6B;
+  --color-muted: #9A9A9A;
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Outfit', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #F9F6F0;
+  color: #1A1A1A;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(184, 134, 11, 0.25);
+  color: #1A1A1A;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F9F6F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B8860B;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Gold gradient text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #B8860B 0%, #D4AF37 50%, #B8860B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gold glow effect */
+.gold-glow {
+  box-shadow: 0 0 30px rgba(184, 134, 11, 0.15);
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 0 40px rgba(184, 134, 11, 0.25);
+}
+
+/* Elegant border */
+.elegant-border {
+  border: 1px solid rgba(184, 134, 11, 0.2);
+}
+
+.elegant-border-hover:hover {
+  border-color: rgba(184, 134, 11, 0.4);
+}
+
+/* Card premium */
+.card-premium {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.8) 0%, rgba(249, 246, 240, 0.9) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(184, 134, 11, 0.15);
+}
+
+/* Button gold */
+.btn-gold {
+  background: linear-gradient(135deg, #B8860B 0%, #D4AF37 100%);
+  color: #FFFFFF;
+  transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, #D4AF37 0%, #E5C55A 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(184, 134, 11, 0.3);
+}
+
+/* Button outline gold */
+.btn-outline-gold {
+  background: transparent;
+  border: 1.5px solid #B8860B;
+  color: #B8860B;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-gold:hover {
+  background: #B8860B;
+  color: #FFFFFF;
+}
+
+/* Decorative line */
+.decorative-line {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, #B8860B 0%, transparent 100%);
+}
+
+.decorative-line-center {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, #B8860B 50%, transparent 100%);
+  margin: 0 auto;
+}
+
+/* Section divider */
+.section-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(184, 134, 11, 0.3) 50%, transparent 100%);
+}
+
+/* Glass card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Fade in up */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Pulse gold */
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(184, 134, 11, 0.4); }
+  50% { box-shadow: 0 0 0 15px rgba(184, 134, 11, 0); }
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 2s infinite;
+}
+
+/* Subtle pattern background */
+.bg-pattern {
+  background-image: 
+    radial-gradient(circle at 1px 1px, rgba(184, 134, 11, 0.1) 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+/* Gradient overlay */
+.gradient-overlay {
+  background: linear-gradient(180deg, rgba(249, 246, 240, 0) 0%, rgba(249, 246, 240, 1) 100%);
+}
+
+/* Text underline animation */
+.underline-gold {
+  position: relative;
+}
+
+.underline-gold::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #B8860B;
+  transition: width 0.3s ease;
+}
+
+.underline-gold:hover::after {
+  width: 100%;
+}
+
+/* Portfolio card hover */
+.portfolio-card {
+  transition: all 0.4s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(184, 134, 11, 0.15);
+}
+
+/* Service card */
+.service-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(184, 134, 11, 0.1);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  border-color: #B8860B;
+  transform: translateY(-4px);
+}
+
+/* Badge */
+.badge-gold {
+  background: linear-gradient(135deg, rgba(184, 134, 11, 0.1) 0%, rgba(212, 175, 55, 0.15) 100%);
+  border: 1px solid rgba(184, 134, 11, 0.2);
+  color: #B8860B;
+}
+
+/* WhatsApp button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  background: #25D366;
+  color: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+  transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+}
